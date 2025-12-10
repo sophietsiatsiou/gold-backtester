@@ -39,21 +39,6 @@ Each strategy is backtested on real price data over several years.
 
 ---
 
-## 📂 Project Structure
-
-gold-backtester/  
-├─ data/
-│  └─ XAUUSD_30sec.csv
-├─ figures/
-│  ├─ equity_curves.png
-│  └─ ma_rsi_plots.png
-├─ src/
-│  └─ Gold_30-sec_candles
-├─ README.md
-└─ requirements.txt
-
----
-
 ## 📈 Features
 
 - Loads and processes 30-second candle data  
@@ -77,3 +62,18 @@ gold-backtester/
   - Price + MA  
   - RSI with thresholds  
 
+---
+
+## Repository Structure
+
+```text
+.
+├─ data/
+│  └─ XAUUSD_30sec.csv
+├─ figures/
+│  ├─ equity_curves.png
+│  └─ ma_rsi_plots.png
+├─ src/
+│  └─ Gold_30-sec_candles
+├─ README.md
+└─ requirements.txt
